@@ -1,0 +1,23 @@
+.footer {
+  width: 100%;
+  background-color: #071108;
+  border-top: 1px solid #eaeaea;
+  padding: 20px 0;
+  position: relative;
+}
+
+.footer__inner {
+  width: 100%;       
+  margin: 0;          
+  display: flex;
+  justify-content: center;
+  align-items: center;     
+  text-align: center;
+  padding: 0 24px;    
+}
+
+
+.footer__copy {
+  font-size: 0.9rem;
+  color: #666;
+}
